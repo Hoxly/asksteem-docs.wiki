@@ -1,5 +1,5 @@
 There are many different ways that you can query the AskSteem index. I've created a video demonstrating each of them, but you may also read their descriptions and examples below.
-https://www.youtube.com/watch?v=gw2kGFLGmxo
+[![AskSteem Search Query Syntax](http://img.youtube.com/vi/gw2kGFLGmxo/0.jpg)](http://www.youtube.com/watch?v=gw2kGFLGmxo "AskSteem Search Query Syntax")
 ### Keyword/Phrase Search
 Like many other search engines, you can search for general phrases and terms. AskSteem will try its best to find the document that is most relevant to your query based on our ranking algorithm. 
 
