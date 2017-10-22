@@ -41,3 +41,31 @@ Which would return:
 	}]
 }
 ```
+
+You can also use the API on users like so:
+`https://api.asksteem.com/related?username=thekyle`
+
+Which would return:
+```json
+{
+	"error": false,
+	"time": 0.371,
+	"results": [{
+		"type": "user",
+		"created": "2017-08-23T01:39:18",
+		"followers_count": 53,
+		"rep": 38.71,
+		"name": "xtine",
+		"post_count": 13,
+		"following_count": 39
+	}, {
+		"type": "user",
+		"created": "2017-09-11T22:09:36",
+		"followers_count": 212,
+		"rep": 38.14,
+		"name": "jlcrypto",
+		"post_count": 187,
+		"following_count": 221
+	}]
+}
+```
