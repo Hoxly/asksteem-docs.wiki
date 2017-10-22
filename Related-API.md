@@ -69,3 +69,5 @@ Which would return:
 	}]
 }
 ```
+
+This endpoint supports many of the parameters of the search endpoint like `include`,`sort_by`, and `order`.
