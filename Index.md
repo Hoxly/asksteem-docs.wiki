@@ -1,5 +1,5 @@
 # AskSteem API Documentation
-Welcome to the official AskSteem API Documentation! In this README you can find some basic steps for getting started, however, for full documentation visit our [wiki](https://github.com/Hoxly/asksteem-docs/wiki)
+Welcome to the official AskSteem API Documentation!
 
 # Getting Started
 Using the AskSteem Search API for basic queries is super simple. 
