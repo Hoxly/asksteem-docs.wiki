@@ -1,0 +1,1 @@
+To search users use `https://api.asksteem.com/search?q=SEARCHQUERY&types=user`
