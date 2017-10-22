@@ -1,4 +1,4 @@
-There are many different ways that you can query the AskSteem index. I've created a [video](http://www.youtube.com/watch?v=gw2kGFLGmxo) demonstrating each of them, but you may also read their descriptions and examples below.
+There are many different ways that you can query the AskSteem index. I've created a [video](http://www.youtube.com/watch?v=gw2kGFLGmxo) demonstrating each of them, but you may also read their descriptions and examples below. Just to be clear the inputs described on this page represent the value that should be passed to the `q` parameter on the search endpoint.
 ### Keyword/Phrase Search
 Like many other search engines, you can search for general phrases and terms. AskSteem will try its best to find the document that is most relevant to your query based on our ranking algorithm. 
 
