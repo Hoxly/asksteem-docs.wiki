@@ -55,3 +55,16 @@ Some other parameters for the search endpoint are:
 * `sort_by` - to sort the search results by a specific field
 * `order` - used in combination with `sort_by` to determine how the specified field should be sorted (`asc` or `desc`)
 * `types` - used to specify the types of content to be included in results (`user` and/or `post`)
+
+# Attribution 
+We require applications that use our API to (unless specifically excepted) show the AskSteem Logo, with a hyperlink to the AskSteem homepage, somewhere immediately visible on the search results page/view without any user interaction. 
+
+Here is an example logo which we recommend you use:
+
+<a href="https://www.asksteem.com"><img src="https://cdn.hoxly.com/asksteem/attribution.png" width="150px"></a>
+
+You can embed it on your page with the following code:
+`<a href="https://www.asksteem.com"><img src="https://cdn.hoxly.com/asksteem/attribution.png"></a>`
+
+# Fees
+At AskSteem, we want to bring powerful, reliable, and robust search to as many STEEM based applications as possible. However, in order to continue developing new advanced API features and providing a continuously updated index we need funding. For that reason, we ask that if applicable, you send 2% post beneficiary rewards to the @hoxly STEEM account. Additionally, paying API users will get priority support and feature requests over non paying API users.
