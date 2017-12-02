@@ -43,7 +43,7 @@ Which would return:
 ```
 
 You can also use the API on users like so:
-`https://api.asksteem.com/related?username=thekyle`
+`https://api.asksteem.com/related?user=thekyle`
 
 Which would return:
 ```json
